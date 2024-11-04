@@ -3,5 +3,9 @@
 This wiki page is organized to help you understand how to create and utilize routable networks using the GMNS format with examples.
 This page presents a series of related content targeting the greater Columbus, Ohio area.
 
-## test
-### test3
+### What is GMNS?
+The General Modeling Network Specification (GMNS) defines a common machine (and human) readable format for sharing routable road network files. It is designed to be used in multi-modal static and dynamic transportation planning and operations models.
+For more information, see the following [wiki](https://github.com/zephyr-data-specs/GMNS)
+
+## Table of Contents
+* 
