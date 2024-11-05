@@ -39,12 +39,16 @@ For a detailed description of this tool, see the following [web page](https://os
 
 #### Install `osm2gmns`
 With Python installed (for the most recent versions, the code may not run), run the following code in a command window (cmd).
-> `pip3 install osm2gmns`
+```python
+pip3 install osm2gmns
+```
 
 #### Import OSM data and save output network as `.csv`
 After importing the `osm2gmns` package, you can load OSM data with the following code.
-> `import osm2gmns as og`
-> `network = og.getNetFromFile('SourceData/ohio_franklin.pbf', network_types=('auto'), link_types=['motorway', 'trunk', 'primary', 'secondary'], connector_link_types=['tertiary'], POI=True, POI_sampling_ratio=0.2)`
+```python
+import osm2gmns as og`
+network = og.getNetFromFile('SourceData/ohio_franklin.pbf', network_types=('auto'), link_types=['motorway', 'trunk', 'primary', 'secondary'], connector_link_types=['tertiary'], POI=True, POI_sampling_ratio=0.2)
+```
 
 * Enter the path where the OSM data file is located in ''
 * `network_types`: Specify the network for the means you want to retrieve from OSM data ('auto', 'bike', 'walk')
