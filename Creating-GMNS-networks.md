@@ -5,7 +5,7 @@ OpenStreetMap (OSM) is a free and open source mapping service that anyone can ed
 More information about OSM can be found on the following [wiki](https://wiki.openstreetmap.org/wiki/Main_Page).
 Using a tool (osm2gmns) based on data from OpenStreetMap, it is possible to convert the network to GMNS format.
 
-## Download OSM files
+## Download OSM data
 Depending on the geographical scope you want to utilize, there are several ways to collect OSM data, as follows:
 
 ### [OpenStreetMap Homepage](https://www.openstreetmap.org)
@@ -23,10 +23,34 @@ The Overpass API is a feature that allows you to download areas from a mirror of
 
 In this article, we will be building a GMNS network for Central Ohio, so we will download the `.osm.pbf` for the Ohio range from Geofabrik downloads.
 
-## Clip the OSM files
+## Clip OSM data
 The downloaded OSM file covers the entire state of Ohio, so it is necessary to limit the data to the analysis range as it may cause unnecessary calculation load or take a long time to analyze.
 We use [Osmconvert](https://wiki.openstreetmap.org/wiki/Osmconvert) to clip the data to only leave data for the analysis range (Windows and Linux only)
+* Place the downloaded Osmconvert program file in the same folder as your OSM data (`.pbf`) and geo-bounded polygon data file (`.poly`) and double-click the program file to run it.
+* The [`osmpoly_export` plugin](https://plugins.qgis.org/plugins/osmpoly_export) in [QGIS](https://www.qgis.org) allows you to convert shape files (`.shp`) to polygon data file (`.poly`).
+* See the following [list](https://wiki.openstreetmap.org/wiki/Osmosis/Polygon_Filter_File_Format#Converting_to/from_POLY_format) for other ways to turn boundaries into polygon data file (`.poly`) format.
 
-## [osm2gmns](https://osm2gmns.readthedocs.io/en/latest/index.html)
+## Convert OSM data
+The OSM data prepared by preprocessing can be converted to GMNS format using the `osm2gmns` tool.
+
+### [osm2gmns](https://osm2gmns.readthedocs.io/en/latest/index.html)
+`osm2gmns` is an open-source Python package that enables users to conveniently obtain and manipulate any networks from OpenStreetMap.
+For a detailed description of this tool, see the following [web page](https://osm2gmns.readthedocs.io/en/latest/index.html#).
+
+#### Install `osm2gmns`
+With Python installed (for the most recent versions, the code may not run), run the following code in a command window (cmd).
+> `pip3 install osm2gmns`
+
+#### Import OSM data and save output network as `.csv`
+After importing the `osm2gmns` package, you can load OSM data with the following code.
+> `import osm2gmns as og`
+> `network = og.getNetFromFile('SourceData/ohio_franklin.pbf', network_types=('auto'), link_types=['motorway', 'trunk', 'primary', 'secondary'], connector_link_types=['tertiary'], POI=True, POI_sampling_ratio=0.2)`
+
+* Enter the path where the OSM data file is located in ''
+* `network_types`: Specify the network for the means you want to retrieve from OSM data ('auto', 'bike', 'walk')
+* `link_types`: Specify the road hierarchy categories you want to import from OSM data (the default is All)
+* `connector_link_types`: Set hierarchy categories for dummy links from POIs and zones to the network
+
+
 
 # Creating GMNS networks from shape file data
