@@ -21,6 +21,12 @@ Set the format to `Protocolbuffer(PBF)` and specify the name of the file to be d
 ### Overpass API
 The Overpass API is a feature that allows you to download areas from a mirror of the OpenStreetMap database. You can automatically download ranges from the API by using the osm2gmns function (`downloadOSMData`) described below. For more information, see the relevant section of the following [web page](https://osm2gmns.readthedocs.io/en/latest/quick-start.html).
 
+In this article, we will be building a GMNS network for Central Ohio, so we will download the `.osm.pbf` for the Ohio range from Geofabrik downloads.
+
+## Clip the OSM files
+The downloaded OSM file covers the entire state of Ohio, so it is necessary to limit the data to the analysis range as it may cause unnecessary calculation load or take a long time to analyze.
+We use [Osmconvert](https://wiki.openstreetmap.org/wiki/Osmconvert) to clip the data to only leave data for the analysis range (Windows and Linux only)
+
 ## [osm2gmns](https://osm2gmns.readthedocs.io/en/latest/index.html)
 
 # Creating GMNS networks from shape file data
