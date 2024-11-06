@@ -47,11 +47,11 @@ pip3 install osm2gmns
 After importing the `osm2gmns` package, you can load OSM data with the following code.
 ```python
 import osm2gmns as og`
-network = og.getNetFromFile('SourceData/ohio_franklin.pbf', network_types=('auto'), link_types=['motorway', 'trunk', 'primary', 'secondary'], connector_link_types=['tertiary'], POI=True, POI_sampling_ratio=0.2)
+network = og.getNetFromFile('SourceData/ohio_franklin.pbf', network_types=('auto'), link_types=['motorway', 'trunk', 'primary', 'secondary'],connector_link_types=['tertiary'], POI=True, POI_sampling_ratio=0.2)
 ```
 
 * Enter the path where the OSM data file is located in ''
-* `network_types`: Specify the network for the means you want to retrieve from OSM data ('auto', 'bike', 'walk')
+* `network_types`: Specify the network for the means you want to retrieve from OSM data (`'auto'`, `'bike'`, `'walk'`)
 * `link_types`: Specify the road hierarchy categories you want to import from OSM data (the default is All)
 * `connector_link_types`: Set hierarchy categories for dummy links from POIs and zones to the network
 
