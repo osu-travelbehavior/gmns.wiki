@@ -59,7 +59,7 @@ og.connectPOIWithNet(network)
 * `POI_sampling_ratio`: Set the percentage of Point of Interest samples to generate. If `1`, includes all Point of Interest data.
 * `connectPOIWithNet`: Create a virtual link from the POI to a nearby node on the network.
 
-
+Modify the converted GMNS file with the following code and save it.
 ```python
 og.consolidateComplexIntersections(network, auto_identify=True)
 og.generateNodeActivityInfo(network)
@@ -68,6 +68,6 @@ og.outputNetToCSV(network, output_folder = 'ohio_columbus_output')
 
 * `consolidateComplexIntersections`: Simplify complex intersection points into a single point.
 * `generateNodeActivityInfo`: 
-* `outputNetToCSV`: Save the GMNS file as a `.csv` to a folder in the path specified in `''`.
+* `outputNetToCSV`: Save the GMNS file as a `.csv` to a folder in the path specified in `output_folder`.
 
 # Creating GMNS networks from shape file data
