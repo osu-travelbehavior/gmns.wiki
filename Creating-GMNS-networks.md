@@ -40,7 +40,7 @@ For a detailed description of this tool, see the following [web page](https://os
 #### Install `osm2gmns`
 With Python installed (for the most recent versions, the code may not run), run the following code in a command window (cmd).
 ```python
-pip3 install osm2gmns
+pip install osm2gmns
 ```
 
 #### Import OSM data and save output network as `.csv`
