@@ -20,6 +20,7 @@ network = pg.read_network()
 ```
 * `read_network`: Import network files within a working directory folder.
 
+## Finding shortest path
 ```python
 network.find_shortest_path(1031, 542, seq_type='link')
 ```
