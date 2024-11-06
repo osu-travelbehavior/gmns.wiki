@@ -6,7 +6,7 @@ GMNS is a universal format for network data that allows you to explore paths bet
 ## Install path4GMNS
 With Python installed (for the most recent versions, the code may not run), run the following code in a command window (cmd).
 ```
-pip3 install path4gmns
+pip install path4gmns
 ```
 
 ## Importing a GMNS network file
