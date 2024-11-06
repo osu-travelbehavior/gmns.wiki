@@ -13,7 +13,6 @@ pip install path4gmns
 ```python
 import path4gmns as pg
 import os
-import pandas as pd
 
 os.chdir('/Users/kong/Desktop/code/ohio_columbus_output')
 network = pg.read_network()
