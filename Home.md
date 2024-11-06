@@ -9,4 +9,5 @@ The General Modeling Network Specification (GMNS) defines a common machine (and 
 For more information, see the following [wiki](https://github.com/zephyr-data-specs/GMNS).
 
 ## Table of Contents
-* 
+* [Creating GMNS networks](https://github.com/osu-travelbehavior/gmns/wiki/%08Creating-GMNS-networks)
+* [Route Search with GMNS format networks](https://github.com/osu-travelbehavior/gmns/wiki/Route-Search-with-GMNS-format-networks)
