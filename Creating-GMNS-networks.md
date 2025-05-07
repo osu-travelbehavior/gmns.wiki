@@ -61,6 +61,7 @@ og.connectPOIWithNet(network)
 Modify the converted GMNS file with the following code and save it.
 ```python
 og.consolidateComplexIntersections(network, auto_identify=True)
+og.fillLinkAttributesWithDefaultValues(network, default_lanes=True, default_speed=True, default_capacity=True)
 og.generateNodeActivityInfo(network)
 og.outputNetToCSV(network, output_folder = 'ohio_columbus_output')
 ```
