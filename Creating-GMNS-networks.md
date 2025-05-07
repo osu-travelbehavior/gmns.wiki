@@ -53,7 +53,7 @@ og.connectPOIWithNet(network)
 
 * Enter the path where the OSM data file is located in `''`.
 * `network_types`: Specify the network for the means you want to retrieve from OSM data (`'auto'`, `'bike'`, `'walk'`).
-* `link_types`: Specify the road hierarchy categories you want to import from OSM data (the default is All).
+* `link_types`: Specify the road hierarchy categories you want to import from OSM data (the default is All, Refer to the [following page](https://wiki.openstreetmap.org/wiki/Key:highway) for OSM link types to determine the hierarchy to be included).
 * `connector_link_types`: Set hierarchy categories for dummy links from POIs and zones to the network.
 * `POI`: If `Truet, the Point of Interest data will be generated together as points.
 * `POI_sampling_ratio`: Set the percentage of Point of Interest samples to generate. If `1`, includes all Point of Interest data.
