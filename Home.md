@@ -10,4 +10,5 @@ For more information, see the following [wiki](https://github.com/zephyr-data-sp
 
 ## Table of Contents
 * [Creating GMNS networks](https://github.com/osu-travelbehavior/gmns/wiki/%08Creating-GMNS-networks)
-* [Route Search with GMNS format networks](https://github.com/osu-travelbehavior/gmns/wiki/Route-Search-with-GMNS-format-networks)
+* [Routing & Analyzing Acessibility with GMNS format networks (DTALite)](https://github.com/osu-travelbehavior/gmns/wiki/Routing-&-Analyzing-Acessibility-with-GMNS-format-networks-(DTALite))
+* [Routing with GMNS format networks (path4GMNS)](https://github.com/osu-travelbehavior/gmns/wiki/Routing-with-GMNS-format-networks-(path4GMNS))
