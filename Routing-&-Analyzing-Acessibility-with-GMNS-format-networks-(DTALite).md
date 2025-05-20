@@ -123,7 +123,7 @@ By using DTALite to perform traffic assignment, you can obtain travel distance a
 > * `dedicated_shortest_path`: Whether to compute the shortest path using only mode-specific links (e.g., bus-only lanes, bike-only paths).
 
 * The `setting.csv` file consists of the following fields (The file `sample_settings.csv` is generated during code execution.):
-> * `route_output` : Specifies whether to generate `route_assignment.csv` during execution.
+> * `route_output` : Specifies whether to generate `route_assignment.csv` during execution. (Set it to `1` to activate)
 
 * The `demand.csv` file consists of the following fields. You must define travel demand values for all existing origin-destination zone pairs.
 > * `o_zone_id` : The ID of the origin zone.
