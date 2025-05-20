@@ -111,7 +111,7 @@ node_poi_file = os.path.join(current_path, "poi_aggregated.csv")
 ### Traffic Assignment with DTALite
 By using DTALite to perform traffic assignment, you can obtain travel distance and time information between each origin-destination pair. Depending on the option settings, route data can also be generated. Based on this information, accessibility measures can be derived.
 
-**OUTPUT**  `link_updated.csv`, `node_updated.csv`, `setting.csv`, `mode_type.csv`, `demand.csv`, `DTALite_Network_Validator_Main.py`
+**INPUT**  `link_updated.csv`, `node_updated.csv`, `setting.csv`, `mode_type.csv`, `demand.csv`, `DTALite_Network_Validator_Main.py`
 
 * The `mode_type.csv` file consists of the following fields (The file `mode_type.csv` is generated during code execution.):
 > * `mode_type`: The mode identifier used during GMNS network conversion.
